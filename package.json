@@ -1,0 +1,40 @@
+{
+  "name": "kube-mcp",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "kubernetes",
+    "k3s",
+    "read-only"
+  ],
+  "author": "Simon Juma",
+  "license": "MIT",
+  "description": "A small, read-only MCP server for Kubernetes",
+  "dependencies": {
+    "@kubernetes/client-node": "^2.0.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ALIBCJH/kube-mcp.git"
+  },
+  "bin": {
+    "kube-mcp": "dist/index.js"
+  }
+}
